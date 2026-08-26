@@ -1,0 +1,14 @@
+artifact_uri: file:///home/wyu3/workspace/Trace_Inversion_Attack/mlruns/0/89f33597fa0d4209b82ea673f74e0975/artifacts
+end_time: 1783529684210
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 89f33597fa0d4209b82ea673f74e0975
+run_name: capable-auk-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783528079652
+status: 3
+tags: []
+user_id: wyu3

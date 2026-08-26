@@ -19,7 +19,7 @@ overwrite_cache: true
 preprocessing_num_workers: 16
 
 ### output
-output_dir: output/step1_inversion/models/inversion_qwen2_5_surrogate_r1
+output_dir: output/step2_inversion/models/inversion_qwen2_5_surrogate_r1
 logging_steps: 1
 save_steps: 10000
 plot_loss: true
